@@ -1,0 +1,86 @@
+ [
+    {
+        "id" :1,
+        "name" :"story book",
+        "tittle" :"Its a story of great warriors",
+        "price" :0,
+        "category" :"free",
+        "image" : "/images/horror.jpg"
+
+
+
+    },
+
+    {
+        "id" :2,
+        "name" :"sports book",
+        "tittle" :"Its about sports",
+        "price" :20,
+        "category" :"free",
+        "image" : "/images/sports-tools.jpg"
+
+    },
+
+    {
+        "id" :3,
+        "name" :"music book",
+        "tittle" :"Its a about music",
+        "price" :30,
+        "category" :"free",
+        "image" :"/images/music.jpg"
+
+    },
+
+    {
+        "id" :4,
+        "name" :"horror book",
+        "tittle" :"Its a story of horor",
+        "price" :0,
+        "category" :"free",
+        "image" :"/images/story.jpg"
+
+    },
+
+    {
+        "id" :5,
+        "name" :"funny book",
+        "tittle" :"Its a story of a fuuny guy",
+        "price" :50,
+        "category" :"free",
+        "image" :"/images/funny.jpg"
+
+
+    },
+
+    {
+        "id" :6,
+        "name" :"electronic book",
+        "tittle" :"Its about new electronic invention",
+        "price" :100,
+        "category" :"free",
+        "image" :"/images/electronic.jpg"
+
+    },
+
+    {
+        "id" :7,
+        "name" :"darkromance book",
+        "tittle" :"Its a about darkromance of a boy and a girl",
+        "price" :1000,
+        "category" :"free",
+        "image" :"/images/dark.jpg"
+
+    },
+
+    {
+        "id" :8,
+        "name" :"Ai book",
+        "tittle" :"Its a about new Ai feature",
+        "price" :0,
+        "category" :"free",
+        "image" :"/images/ai.jpg"
+
+
+    }
+ ]
+
